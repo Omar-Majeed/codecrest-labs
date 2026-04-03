@@ -5,7 +5,8 @@ import Navbar from "@/components/Navbar";
 import TransformSection from "@/sections/TransformSection";
 import TrustedBySection from "@/sections/TrustedBySection";
 import SeoPartnerSection from "@/sections/SeoPartnerSection";
-import BusinessTrustSection from "@/sections/BusinessTrustSection"
+import BusinessTrustSection from "@/sections/BusinessTrustSection";
+import ServicesSection from "@/sections/ServicesSection";
 import { Inter } from "next/font/google";
 
 
@@ -43,6 +44,7 @@ export default function RootLayout({
         <SeoPartnerSection/>
         <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[500px] h-[100px] bg-blue-600/20 blur-[140px] rounded-full z-10"></div>
         <BusinessTrustSection/>
+        <ServicesSection/>
       </body>
     </html>
   );
